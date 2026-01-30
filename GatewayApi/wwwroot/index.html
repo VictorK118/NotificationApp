@@ -1,0 +1,19 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <title>NotificationApp</title>
+</head>
+<body>
+<h2>Send notification</h2>
+<button onclick="send()">Send</button>
+<pre id="result"></pre>
+
+<script>
+    async function send() {
+        const res = await fetch('/notify', { method: 'POST' });
+        document.getElementById('result').innerText = await res.text();
+    }
+</script>
+</body>
+</html>
