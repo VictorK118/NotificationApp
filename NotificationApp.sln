@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GatewayApi", "GatewayApi\GatewayApi.csproj", "{A92C7144-E3A9-4915-A03E-DC2849B6C93E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogWorker", "LogWorker\LogWorker.csproj", "{B28B063B-FEE4-40A5-913E-CB91350D67FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailWorker", "EmailWorker\EmailWorker.csproj", "{90895CD0-A604-43CD-A6C4-D1C74C04226D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{97FEA9A6-2D64-4300-815E-8A916DAE0144}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yaml = docker-compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A92C7144-E3A9-4915-A03E-DC2849B6C93E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A92C7144-E3A9-4915-A03E-DC2849B6C93E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A92C7144-E3A9-4915-A03E-DC2849B6C93E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A92C7144-E3A9-4915-A03E-DC2849B6C93E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B28B063B-FEE4-40A5-913E-CB91350D67FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B28B063B-FEE4-40A5-913E-CB91350D67FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B28B063B-FEE4-40A5-913E-CB91350D67FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B28B063B-FEE4-40A5-913E-CB91350D67FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90895CD0-A604-43CD-A6C4-D1C74C04226D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90895CD0-A604-43CD-A6C4-D1C74C04226D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90895CD0-A604-43CD-A6C4-D1C74C04226D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90895CD0-A604-43CD-A6C4-D1C74C04226D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
